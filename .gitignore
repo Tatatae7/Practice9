@@ -1,0 +1,21 @@
+# Python 
+__pycache__/ 
+*.py[cod] 
+*$py.class 
+Режим вывода команд на экран (ECHO) включен.
+# Virtual Environment 
+venv/ 
+Режим вывода команд на экран (ECHO) включен.
+# Database 
+planner.db 
+*.db 
+Режим вывода команд на экран (ECHO) включен.
+# Environment variables 
+.env 
+Режим вывода команд на экран (ECHO) включен.
+# IDE 
+.vscode/ 
+.idea/ 
+Режим вывода команд на экран (ECHO) включен.
+# OS 
+.DS_Store 
